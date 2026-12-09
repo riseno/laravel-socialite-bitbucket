@@ -9,7 +9,8 @@ readme = "README.md"
 repository = "https://github.com/riseno/laravel-socialite-bitbucket"
 keywords = ["laravel", "socialite", "oauth", "bitbucket", "auth"]
 categories = ["web-programming", "authentication"]
-publish = false
+# Git already leaves it out. This keeps it out when packaging outside git too.
+exclude = [".env"]
 
 [dependencies]
 laravel = { package = "laravel-rust", version = "=0.3.0", default-features = false }
