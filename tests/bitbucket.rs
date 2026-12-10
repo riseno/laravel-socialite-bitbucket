@@ -1,6 +1,6 @@
 //! Signing in with Bitbucket from the redirect to a logged-in session, with Bitbucket's token
-//! endpoint and API faked by `client::fake()`. The README's code is in it word for word, in the
-//! modules a Laravel app keeps it in.
+//! endpoint and API faked by `client::fake()`. The README's code, apart from At a glance, is in it
+//! word for word, in the modules a Laravel app keeps it in.
 
 use std::collections::HashMap;
 
