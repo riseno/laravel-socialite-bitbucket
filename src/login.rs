@@ -5,7 +5,8 @@ use serde::{Deserialize, Serialize};
 use subtle::ConstantTimeEq;
 
 use crate::config::{callback_url, credentials};
-use crate::{Bitbucket, PROVIDER, profile, tokens};
+use crate::services::{profile, tokens};
+use crate::{Bitbucket, PROVIDER};
 
 /// The session key of the login waiting for Bitbucket's callback.
 const LOGIN: &str = "bitbucket_login";

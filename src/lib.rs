@@ -10,16 +10,15 @@
 mod config;
 mod driver;
 mod login;
-mod profile;
 mod provider;
-mod tokens;
+mod services;
 
 use laravel::auth::social;
 
 pub use driver::Bitbucket;
 pub use login::{Callback, callback, redirect};
 pub use provider::BitbucketServiceProvider;
-pub use tokens::refresh;
+pub use services::tokens::refresh;
 
 /// Provider name, and the prefix of the `BITBUCKET_*` variables.
 pub const PROVIDER: &str = "bitbucket";
