@@ -4,16 +4,18 @@ Bitbucket Cloud sign-in for [Laravel Rust social login](https://laravel.com/rust
 
 ## Why
 
-Bitbucket's login doesn't fit `social::user`: its token endpoint takes the OAuth consumer's key and secret by HTTP Basic auth, which the framework's token exchange doesn't send, and Bitbucket has no PKCE ([BCLOUD-23469](https://jira.atlassian.com/browse/BCLOUD-23469)). [`laravel-socialite-providers` 0.3.0](https://crates.io/crates/laravel-socialite-providers/0.3.0) covers the other providers and omits Bitbucket. This crate adds the [`Driver`](https://docs.rs/laravel-rust/0.3.0/laravel/auth/social/trait.Driver.html) and the two routes Bitbucket needs, and hands back the same `social::User` as the other providers.
+Bitbucket's login doesn't fit `social::user`: its token endpoint takes the OAuth consumer's key and secret by HTTP Basic auth, which the framework's token exchange doesn't send, and Bitbucket has no PKCE ([BCLOUD-23469](https://jira.atlassian.com/browse/BCLOUD-23469)). [`laravel-socialite-providers` 0.4.0](https://crates.io/crates/laravel-socialite-providers/0.4.0) covers the other providers and omits Bitbucket. This crate adds the [`Driver`](https://docs.rs/laravel-rust/0.4.0/laravel/auth/social/trait.Driver.html) and the two routes Bitbucket needs, and hands back the same `social::User` as the other providers.
 
 ## Requirements
 
-Rust 1.99 or newer and `laravel-rust` 0.3.0.
+Rust 1.99 or newer and `laravel-rust` 0.4.0. For `laravel-rust` 0.3, use `laravel-socialite-bitbucket = "0.1"`.
+
+Remember-me logins made on laravel-rust 0.3 have no expiry date in 0.4, so remembered users sign in again once their sessions expire.
 
 ## Install
 
 ```toml
-laravel-socialite-bitbucket = "0.1"
+laravel-socialite-bitbucket = "0.2"
 ```
 
 ## At a glance
